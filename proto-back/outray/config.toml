@@ -1,0 +1,13 @@
+# Outray tunnel config for proto-back.
+# 1) Install CLI:   npm install -g outray
+# 2) Login:         outray login
+# 3) Reserve the subdomain in Outray console: Tunnels -> Subdomains (same org) -> reserve "ventord-wa"
+# 4) Run (from proto-back): outray start
+#
+# Fixed public URL (after reserving "ventord-wa"):
+#   https://ventord-wa.tunnel.outray.app/whatsapp/webhook
+
+[tunnel.whatsapp]
+protocol = "http"
+local_port = 3001
+subdomain = "ventord-wa" # reserve this same name in Outray console (change if taken)

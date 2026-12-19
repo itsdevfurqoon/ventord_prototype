@@ -1,0 +1,8 @@
+node_modules
+dist
+*.log
+install.txt
+check.txt
+.env
+.env.*
+!.env.example
